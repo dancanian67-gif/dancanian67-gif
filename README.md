@@ -2,7 +2,7 @@
 
 ## Backend Software Engineer | Python • Flask • PostgreSQL
 
-I'm a Software Engineering enthusiast and Mathematics & Computer Science student at the Multimedia University of Kenya, passionate about building scalable backend systems that solve real business problems.
+Backend Software Engineer and Mathematics & Computer Science student at Multimedia University of Kenya with a strong interest in enterprise systems, backend architecture and financial technology.
 
 Currently focused on:
 
